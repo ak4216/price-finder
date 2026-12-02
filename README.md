@@ -11,7 +11,7 @@ Small game developer studios might be unsure about what to price their new game 
 My app answers three questions:
 1. **Market price:** What do games in the studio’s genre cost, and has that changed over the years? 
 2. **Ratings:** In that genre, do more expensive games get better or worse ratings? 
-3. **Revenue:** For a genre of games, what are the median costs of games grouped by their setting (fantast, sci-fi, etc.) ?
+3. **Costs:** For a genre of games, what are the median costs of games grouped by their setting (fantast, sci-fi, etc.) ?
 
     
 ## Data
