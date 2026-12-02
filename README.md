@@ -33,6 +33,7 @@ Subquestion 2- Do cheaper or more expensive games perform better for a given gen
 Median rating of cheaper games: 86.0
 Median rating of more expensive games: 89.0
 
+
 ## AI Use Disclosure
 I used Claude to assist me whenever I got stuck. For example, I was having trouble figuring out how to get the Gemini API key to apply to each game in the data set. I double checked every line of code that Claude gave to me, and I understand what I took from it. I understand every line of code I am submitting. 
 
