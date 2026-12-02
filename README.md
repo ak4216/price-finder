@@ -6,7 +6,6 @@ My app helps indie game studios decide pricing by analyzing and comparing prices
 
 ## Problem
 Small game developer studios might be unsure about what to price their new game on launch. This app helps them analyze studios who have released similar games based on genre, ratings, etc. This data gives them a better idea of what similar games were priced at upon launch. 
-Who your user is, what decision they have to make, and why it's hard without your app. (2-3 sentences)
 
 ## What it does
 My app answers three questions:
@@ -20,16 +19,22 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 - Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- I used the GEMINI API key as my outside tool to read through all the short descriptions and sort them into different categories based on the settings of the game. It then gives you the median prices for those categories. 
 
 ## How to run it
-Coming soon
+1. Open price_finder from this repository. 
+2. Put steam_games.csv in your Google Drive in the same folder as the notebook.
+3. Get a free Gemini API key. In Colab, click the key icon and add a secret named GOOGLE_API_KEY with your key as its value, and turn on Notebook access.
+4. Adjust the genre inputs to your choosing based on what style of game you are trying to launch.
+5. Choose runtime -> run all. The last tab will take around 2-3 minutes to finish running. 
 
 ## Example output
-Coming soon
+Subquestion 2- Do cheaper or more expensive games perform better for a given genre? 
+Median rating of cheaper games: 86.0
+Median rating of more expensive games: 89.0
 
 ## AI Use Disclosure
-Coming soon
+I used Claude to assist me whenever I got stuck. For example, I was having trouble figuring out how to get the Gemini API key to apply to each game in the data set. I double checked every line of code that Claude gave to me, and I understand what I took from it. I understand every line of code I am submitting. 
 
 ## Author
 Aayush Kumar
