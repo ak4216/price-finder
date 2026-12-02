@@ -35,7 +35,13 @@ Median rating of more expensive games: 89.0
 
 
 ## AI Use Disclosure
-I used Claude to assist me whenever I got stuck. For example, I was having trouble figuring out how to get the Gemini API key to apply to each game in the data set. I double checked every line of code that Claude gave to me, and I understand what I took from it. I understand every line of code I am submitting. 
+
+* **I used AI tools while completing this work:** Yes
+  * **Tools used: Claude:**
+  * **What I asked AI for: I used Claude to help me understand what the outside tool will help me with. For example, I was having trouble figuring out how to get the Gemini API key to apply to each game in the data set **
+  * **What I added, changed, or fixed in the AI's output : For all code, I asked the AIs to explain the concepts to me first. If I still did not undestand what to do, I would ask it for guidance and then implement what it said.**
+  * **What I designed and wrote entirely myself: I wrote all the code myself, the AI was used to explain and sometimes walk me through how to do the code.**
+* **I understand every line of code I am submitting:** Yes
 
 ## Author
 Aayush Kumar
